@@ -1164,6 +1164,8 @@ class Component extends DCLogic {
 
   // With two or more questions, one word budget for the whole answer and the shared parts
   // said once (PO-127), added last so it overrides each question's own length and closing.
+  // With an answer style, every part keeps it, rather than falling back to the summary and
+  // list some question prompts ask for (PO-155).
   withBudget = (text, count) => {
     if (count < 2) return text;
     const style = this.state.browseAnswers.style;
@@ -1173,6 +1175,7 @@ class Component extends DCLogic {
       + `I have asked ${count} questions. Answer each in turn under its own short heading, in the order I asked them. `
       + `Keep the whole reply to no more than ${b.base + b.each * count} words: about ${b.each} words for each question, plus a short opening and close. `
       + `This replaces the word limits given with each question${hasStyle ? ' and in the presentation note above' : ''}. `
+      + (hasStyle ? 'Present every question\'s answer the way the presentation note above asks, even where a question asks for a summary or a list. ' : '')
       + 'Say once, at the very start, that this is general information and not regulated financial advice. '
       + 'Then, once at the end for all the questions together rather than after each one, give the one thing to do first, the pointers to free guidance and to a regulated financial adviser, and one or two follow-up questions. '
       + 'Everything else I asked for in each question still applies.';

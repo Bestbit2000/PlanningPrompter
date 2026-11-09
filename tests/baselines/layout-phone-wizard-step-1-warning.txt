@@ -45,7 +45,7 @@ body 0,0,375,1734 s0
 #q_foundation_6 50,656.5,24,24 s40
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label1>span2 86,652.5,239,105 s41
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label1>span2>span1 86,652.5,239,23.5 s42
-#dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label1>span2>span1>span1 86,653.5,108,20 s43
+#dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label1>span2>span1>span1 86,653.5,191.5,20 s43
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label1>span2>span2 86,680,239,70 s44
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label1>span2>span2>span1 86,681,230,66.5 s45
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label2 32,785.5,311,118 s46
@@ -59,14 +59,14 @@ body 0,0,375,1734 s0
 #q_foundation_2 50,935.5,24,24 s40
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label3>span2 86,931.5,239,82 s47
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label3>span2>span1 86,931.5,239,23.5 s42
-#dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label3>span2>span1>span1 86,932.5,120.5,20 s43
+#dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label3>span2>span1>span1 86,932.5,215.5,20 s43
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label3>span2>span2 86,958.5,239,46.5 s48
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label3>span2>span2>span1 86,959.5,199.5,43.5 s45
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label4 32,1041,311,141 s39
 #q_foundation_8 50,1063,24,24 s40
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label4>span2 86,1059,239,105 s41
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label4>span2>span1 86,1059,239,23.5 s42
-#dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label4>span2>span1>span1 86,1060,168.5,20 s43
+#dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label4>span2>span1>span1 86,1060,196,20 s43
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label4>span2>span2 86,1086.5,239,70 s44
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label4>span2>span2>span1 86,1087.5,227.5,66.5 s45
 #dc-root>div1>div1>main2>div1>div4>div1>div4>div3>label5 32,1192,311,118 s46
