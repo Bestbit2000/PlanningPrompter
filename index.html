@@ -1165,12 +1165,13 @@ class Component extends DCLogic {
   // With two or more questions, one word budget for the whole answer and the shared parts
   // said once (PO-127), added last so it overrides each question's own length and closing.
   // With an answer style, every part keeps it, rather than falling back to the summary and
-  // list some question prompts ask for (PO-155).
+  // list some question prompts ask for (PO-155). One question with an answer style gets the
+  // same instruction in one line, as its prompt asks for a summary and a list too (PO-183).
   withBudget = (text, count) => {
-    if (count < 2) return text;
     const style = this.state.browseAnswers.style;
-    const b = COMBINED_BUDGET[style] || COMBINED_BUDGET;
     const hasStyle = !!((PROMPTS_DATA.styleBlocks || {})[style] || {}).text;
+    if (count < 2) return hasStyle ? text + '\n' + 'Present my answer this way even where my question asks for a summary or a list.' : text;
+    const b = COMBINED_BUDGET[style] || COMBINED_BUDGET;
     return text + '\n\n' + 'How to answer these together:\n'
       + `I have asked ${count} questions. Answer each in turn under its own short heading, in the order I asked them. `
       + `Keep the whole reply to no more than ${b.base + b.each * count} words: about ${b.each} words for each question, plus a short opening and close. `

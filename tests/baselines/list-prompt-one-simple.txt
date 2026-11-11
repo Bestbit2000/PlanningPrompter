@@ -1,0 +1,26 @@
+1. Ways to take my pension
+I want to know the main ways I can take money from my pension. Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that answers my question straight away.
+
+The main points, most important first, are these. The first is the ways I can take money from a defined contribution pension pot (a pot built up from payments into it, as opposed to a pension based on salary and years of service): taking a tax-free lump sum, taking a flexible income while the rest stays invested, buying an annuity (a guaranteed income, usually for life), taking cash lump sums as and when I need them, and cashing in the whole pot. For each way, give its key figures, such as how much can be taken tax-free and how the rest is taxed, rather than describing it in general terms. The second main point is the main trade-offs between these ways, such as certainty against flexibility, the risk of running out of money, and the chance of paying more Income Tax by taking a lot in one year. The third is the earliest age I can usually take money out. A story about one or two people, or five short bullets, should be able to cover these main points on their own.
+
+Anything else is optional. Only if it helps, briefly say how a defined benefit pension (one that pays an income based on salary and years of service) differs, or that mixing the ways is possible. Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as the State Pension or inheritance tax unless they change the answer.
+
+Please explain every pension term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make.
+
+Please flag any step that cannot be undone, such as cashing in a pot or buying an annuity, and briefly mention the warning signs of a pension scam.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then point me to free, impartial guidance from MoneyHelper and Pension Wise, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.
+
+How to present your answer:
+For each question, use no more than 300 words, even if it asks for a longer answer. Start with the not-advice line, then the gist in one or two short sentences. The gist always names the current UK tax year the rules are for, written as two years with a slash, even when there are no figures. Then at most five bullets, one point each, however much it asks: leave the rest out. Each is one short everyday sentence, like telling a friend. Leave out cost ranges, rates and other dates I did not ask for. Explain every pension term, benefit name and initials plainly the first time. Stay this short to the last line. After the bullets, add warnings, one concrete first step and where to get help in one or two short lines. This is only about presentation; everything else I asked for still applies.
+Present my answer this way even where my question asks for a summary or a list.

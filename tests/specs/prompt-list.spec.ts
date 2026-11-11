@@ -148,6 +148,21 @@ test.describe('Prompt list', () => {
     expect(two.trim().endsWith('Everything else I asked for in each question still applies.')).toBe(true);
   });
 
+  // One question keeps the chosen style even where its own prompt asks for a summary or a
+  // list: the style paragraph, then one line that says so (PO-183).
+  for (const style of STYLES) {
+    test(`one question in answer style "${style.label}" ends with the line that keeps the style (PO-183)`, async ({ tool, page }) => {
+      await tool.answerQuiz(STAGES[1].label, STAGES[1].topics[1].label, style.label);
+      await rows(tool).nth(0).click();
+      await tool.button('Create my prompt →').click();
+      const prompt = (await page.getByRole('region', { name: 'Your prompt' }).textContent())!;
+      expect(prompt).not.toContain('How to answer these together');
+      expect(prompt).not.toContain("Present every question's answer");
+      expect(prompt.trim().endsWith('still applies.\nPresent my answer this way even where my question asks for a summary or a list.')).toBe(true);
+      expect(prompt).toMatchSnapshot(`list-prompt-one-${style.id}.txt`);
+    });
+  }
+
   test('one question says "1 question", and "Change my questions" goes back with the choice kept', async ({ tool, page }) => {
     await tool.answerQuiz(STAGES[0].label, STAGES[0].topics[1].label, STYLES[2].label);
     await rows(tool).first().click();
