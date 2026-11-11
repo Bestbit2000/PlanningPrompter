@@ -1,0 +1,215 @@
+﻿Section,Id,Current title,Current question,Proposed title,Proposed question,Change,Shown under: Still building up towards retirement,Shown under: Thinking about retiring soon,Shown under: I'm already taking income,Number of answers it appears under,Notes,Trial score and sign-off,Draft AI prompt (optimised from the question),Reviewer comments
+Foundations of a plan,foundation_6,Type of pension,"I'm not sure what kind of pension I have. How can I find out, and why does it matter?",Type of pension,"I'm not sure what kind of pension I have. How can I find out, and why does it matter?",Unchanged,What I have and what I might get,What I will get and whether it is enough,,2,,,,
+Foundations of a plan,foundation_1,How much income to aim for,What should I aim for as a realistic monthly retirement income?,How much income to aim for,What should I aim for as a realistic monthly retirement income?,Unchanged,How much I need and how to get there,What I will get and whether it is enough,,2,,,,
+Foundations of a plan,foundation_7,What my pensions will pay,How much income will I get from the pensions I already have?,What my pensions will pay,How much income will I get from the pensions I already have?,Unchanged,What I have and what I might get,What I will get and whether it is enough,,2,,,,
+Foundations of a plan,foundation_2,The State Pension,How much State Pension can I expect to get?,The State Pension,How much State Pension can I expect to get?,Unchanged,What I have and what I might get,What I will get and whether it is enough,,2,,,,
+Foundations of a plan,foundation_3,Turning a pension into income,"What are my options for taking money from my pension, and what are the pros and cons of each?",,,Split into 2 (the rows below),,,,0,"Every option with the pros and cons of each was too long a list for a short answer or a story. The id is kept, archived, so past counts stay readable.",,,
+Foundations of a plan,foundation_10,,,Ways to take my pension,What are the main ways I can take money from my pension?,"New: split from ""Turning a pension into income""",,My options for taking my pension,,1,,"92 of a ceiling of 95: 96.8% of the best achievable, signed off","I want to know the main ways I can take money from my pension. Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that answers my question straight away.
+
+The main points, most important first, are these. The first is the ways I can take money from a defined contribution pension pot (a pot built up from payments into it, as opposed to a pension based on salary and years of service): taking a tax-free lump sum, taking a flexible income while the rest stays invested, buying an annuity (a guaranteed income, usually for life), taking cash lump sums as and when I need them, and cashing in the whole pot. For each way, give its key figures, such as how much can be taken tax-free and how the rest is taxed, rather than describing it in general terms. The second main point is the main trade-offs between these ways, such as certainty against flexibility, the risk of running out of money, and the chance of paying more Income Tax by taking a lot in one year. The third is the earliest age I can usually take money out. A story about one or two people, or five short bullets, should be able to cover these main points on their own.
+
+Anything else is optional. Only if it helps, briefly say how a defined benefit pension (one that pays an income based on salary and years of service) differs, or that mixing the ways is possible. Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as the State Pension or inheritance tax unless they change the answer.
+
+Please explain every pension term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make.
+
+Please flag any step that cannot be undone, such as cashing in a pot or buying an annuity, and briefly mention the warning signs of a pension scam.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then point me to free, impartial guidance from MoneyHelper and Pension Wise, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Foundations of a plan,foundation_11,,,Taking my tax-free cash,What are the pros and cons of taking the tax-free part of my pension all at once rather than in stages?,"New: split from ""Turning a pension into income""",,My options for taking my pension,,1,"""Buying a guaranteed income"" and ""Not running out of money"" already cover annuities and drawing an income.","91 of a ceiling of 93: 97.8% of the best achievable, signed off","What are the pros and cons of taking the tax-free part of my pension all at once rather than in stages? Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that compares taking the tax-free cash all at once with taking it in stages, in a line or two, before any detail.
+
+The main points, most important first, are these. The first is how each way works: taking the whole tax-free lump sum in one go, usually up to a quarter of the pot, against taking it in stages, either by moving parts of the pot into drawdown (where the money stays invested and I take an income from it) or by taking cash sums where part of each is tax-free and the rest is taxed. Please give the key figures, such as the usual tax-free share and the overall cap on tax-free cash. The second main point is the trade-offs, with a short worked example in round numbers where it helps: having a large sum now for a big expense or to clear debts, against keeping more of the money invested and spreading tax-free cash over the years to keep my taxable income lower. The third is what can go wrong with taking it all at once, such as cash losing value to inflation if it sits in a bank account, or the money being spent too soon. A story about one or two people, or five short bullets, should be able to cover these main points on their own.
+
+Anything else is optional. Only if it helps, briefly mention that taking tax-free cash on its own does not reduce how much I can pay into pensions in future, while taking taxable income can. Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as inheritance tax unless they change the answer.
+
+Please explain every pension term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make.
+
+Please say plainly that taking tax-free cash cannot be undone, and briefly mention the warning signs of a pension scam, as people with large lump sums are often targeted.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then point me to free, impartial guidance from MoneyHelper and Pension Wise, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Foundations of a plan,foundation_5,How much I need to save,How big a pension pot do I need to give me the income I want?,How much I need to save,How big a pension pot do I need to give me the income I want?,Unchanged,How much I need and how to get there,What I will get and whether it is enough,,2,,,,
+Foundations of a plan,foundation_8,What affects my pension,"What decides how much pension I end up with, and which of those things can I change?",What affects my pension,"What decides how much pension I end up with, and which of those things can I change?",Unchanged,What I have and what I might get,,,1,,,,
+Foundations of a plan,foundation_9,When I can take my pension,How old do I need to be before I can take money from my pension?,When I can take my pension,How old do I need to be before I can take money from my pension?,Unchanged,What I have and what I might get,My options for taking my pension,,2,,,,
+Foundations of a plan,foundation_4,Planning with a partner,How can my partner and I work out our pensions and retirement income together?,Planning with a partner,How can my partner and I work out our pensions and retirement income together?,Unchanged,What could change my plans,,Planning for later life and my family,2,,,,
+Things to consider,awareness_1,Not running out of money,How much can I take out of my pension each year and still make it last?,Not running out of money,How much can I take out of my pension each year and still make it last?,Unchanged,,,Making my money last,1,,,,
+Things to consider,awareness_2,Stock market ups and downs,What happens to my pension income if the stock market falls?,Stock market ups and downs,What happens to my pension income if the stock market falls?,Unchanged,,,Making my money last,1,,,,
+Things to consider,awareness_3,Rising prices,"How will inflation affect my retirement income, and what can protect it?",Rising prices,"How will inflation affect my retirement income, and what can protect it?",Unchanged,What could change my plans,,Making my money last,2,,,,
+Things to consider,awareness_4,Paying for care,"What might care cost when I am older, and how can I plan for it?",Paying for care,"What might care cost when I am older, and how can I plan for it?",Unchanged,,,Planning for later life and my family,1,,,,
+Things to consider,awareness_5,Common mistakes to avoid,Where do people most often go wrong when planning their retirement income?,,,Split into 2 (the rows below),,,,0,"Open-ended, so answers became long lists of mistakes; splitting by stage keeps each to the mistakes that matter at that point. The id is kept, archived, so past counts stay readable.",,,
+Things to consider,awareness_11,,,Mistakes while saving,What mistakes do people most often make while saving for retirement?,"New: split from ""Common mistakes to avoid""",How much I need and how to get there,,,1,,"91 of a ceiling of 94: 96.8% of the best achievable, signed off","What mistakes do people most often make while saving for retirement? Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that names the most common mistakes straight away.
+
+Please cover no more than four mistakes, choosing the ones that cost people the most, and give each one a single key figure or short example that shows its cost, rather than a general table of rules first. The main points, most important first, are these. The first is starting late or saving too little, and how much difference a few extra years of saving can make to the final pot. The second is opting out of a workplace pension or paying in less than the employer would match, and so missing out on the employer's contributions and the tax relief (the top-up from the government on money paid into a pension). The third is losing track of old pensions or paying high charges without noticing, and how much a small difference in yearly charges can add up to over time. A story about one or two people, or five short bullets, should be able to cover these main points on their own.
+
+Anything else is optional. Only if it helps, briefly mention one other common mistake, such as not checking how the pension is invested. Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as inheritance tax, or the rules for taking money out of a pension, unless they change the answer.
+
+Please explain every pension term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make, such as the growth rate or charges used in an example.
+
+Please flag any step that cannot be undone, if one comes up.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then point me to free, impartial guidance from MoneyHelper, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Things to consider,awareness_12,,,Mistakes when starting to take money,What mistakes do people most often make when they start taking money from their pension?,"New: split from ""Common mistakes to avoid""",,What to sort out before I retire,,1,,"90 of a ceiling of 94: 95.7% of the best achievable, signed off","What mistakes do people most often make when they start taking money from their pension? Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that names the most common mistakes straight away.
+
+Please cover no more than four mistakes, choosing the ones that cost people the most, and give each one a single key figure or short example in round numbers that shows its cost, rather than a general table of rules first. The main points, most important first, are these. The first is paying more Income Tax than needed, by taking a large taxable sum in one tax year, or by being put on an emergency tax code on a first payment; if you show this with an example, give the rough amount of tax taken and say how it can be claimed back. The second is taking money too fast or too early and running out, including taking more than is needed and leaving it in a bank account where it loses value to inflation. The third is taking a taxable income through drawdown (keeping the money invested and taking it out as needed) or cash lump sums without realising this cuts how much can be paid into pensions in future with tax relief. A story about one or two people, or five short bullets, should be able to cover these main points on their own.
+
+Anything else is optional. Only if it helps, briefly mention one other common mistake, such as not shopping around before buying an annuity (a guaranteed income, usually for life). Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as the State Pension or inheritance tax unless they change the answer.
+
+Please explain every pension term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make.
+
+Please flag any step that cannot be undone, such as cashing in a pot or buying an annuity, and briefly mention the warning signs of a pension scam.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then point me to free, impartial guidance from MoneyHelper and Pension Wise, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Things to consider,awareness_6,If my plans change,"What can I do if I have to retire early, my investments do badly, or I live much longer than I expected?",,,Split into 3 (the rows below),,,,0,"Asked three different things at once (retiring early, investments doing badly, living longer), so answers covered each thinly. The id is kept, archived, so past counts stay readable.",,,
+Things to consider,awareness_8,,,Retiring earlier than planned,What can I do if I have to stop work earlier than I planned?,"New: split from ""If my plans change""",What could change my plans,What to sort out before I retire,,2,,"90 of a ceiling of 92: 97.8% of the best achievable, signed off","What can I do if I have to stop work earlier than I planned? Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that answers my question straight away.
+
+The main points, most important first, are these. The first is the option of taking money from a pension early: the earliest age this is usually allowed, how a defined contribution pension (a pot built up from payments into it) can be taken as a tax-free lump sum or as an income taken out as needed, and how a defined benefit pension (one based on salary and years of service) is usually reduced if taken early, with a typical figure for that reduction. The second is how to cover the gap before the State Pension starts, with key figures: using savings or any redundancy pay, and the main benefits that may help if I cannot work, such as New Style Jobseeker's Allowance or Employment and Support Allowance. The third, briefly, is protecting my State Pension during the gap, for example through National Insurance credits. A story about one or two people, or five short bullets, should be able to cover these main points on their own. If you include a worked example, keep it to one short example in round numbers that ends with the result, such as the yearly shortfall.
+
+Anything else is optional. Only if it helps, briefly mention working part-time as a way to ease the gap. Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as inheritance tax unless they change the answer.
+
+Please explain every pension term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make.
+
+Please say plainly that taking pension money, or taking a defined benefit pension early, usually cannot be undone, and briefly mention the warning signs of a pension scam.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then you must point me to free, impartial guidance from MoneyHelper and from Pension Wise, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Name all three. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Things to consider,awareness_9,,,If my investments fall before I retire,What can I do if my pension investments fall in value shortly before I plan to retire?,"New: split from ""If my plans change""",What could change my plans,What to sort out before I retire,,2,"Covers the years before retiring; ""Stock market ups and downs"" already covers a fall once income has started.","91 of a ceiling of 92: 98.9% of the best achievable, signed off","What can I do if my pension investments fall in value shortly before I plan to retire? Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that answers my question straight away, before any table or general pension rules.
+
+The main points, most important first, are these. The first is the options for dealing with a fall, each set out with its trade-off and, where it helps, one key figure: waiting before taking money so the investments have time to recover, retiring later or working part-time, taking smaller amounts at first or using other savings, and taking only the tax-free cash for now. The second is why selling or taking large amounts straight after a fall can do lasting harm, because money taken out cannot recover when markets do; if you use the term pound-cost ravaging, explain it in plain words. Please show this with one short example in round numbers. The third, briefly, is whether my pension was already being moved into lower-risk investments as I near retirement, as many lifestyle funds (funds that shift automatically to lower-risk investments as retirement gets closer) do. A story about one or two people, or five short bullets, should be able to cover these main points on their own.
+
+Anything else is optional. Only if it helps, briefly mention that annuity rates (the income you get for each pound when buying a guaranteed income for life) depend mainly on interest rates and gilt yields (the return on UK government bonds) and life expectancy, not on share prices. Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as State Pension age or inheritance tax unless they change the answer.
+
+Please explain every pension term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make, such as the size of the fall in an example.
+
+Please flag any step that cannot be undone, such as cashing in a pot or buying an annuity, and briefly mention the warning signs of a pension scam.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then point me to free, impartial guidance from MoneyHelper and Pension Wise, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Things to consider,awareness_10,,,Living longer than expected,How can I plan for the chance that I live much longer than I expect?,"New: split from ""If my plans change""",What could change my plans,,Planning for later life and my family,2,,"90 of a ceiling of 91: 98.9% of the best achievable, signed off","How can I plan for the chance that I live much longer than I expect? Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that answers my question straight away.
+
+The main points, most important first, are these. The first is how likely it is to live well beyond average life expectancy, with one or two figures, such as the chance of a 65-year-old reaching 90, taken from the Office for National Statistics (ONS) life expectancy figures, naming the source and its date. The second is the main options for making money last, set out as options with their trade-offs rather than as instructions: planning for a longer life than average, which means spending less each year; using guaranteed income for life, such as the State Pension or an annuity (an income bought with pension savings that is paid for life), which gives certainty but less flexibility; and keeping savings invested in drawdown (taking money out as needed while the rest stays invested), which keeps flexibility but carries the risk of running out. The third, only as an option with its trade-off, is putting off claiming the State Pension to get a higher weekly amount later. A story about one or two people, or five short bullets, should be able to cover these main points on their own.
+
+Anything else is optional. Only if it helps, briefly mention that the cost of care in later life is one reason a long life can cost more. Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as tax-free cash, the Personal Allowance or inheritance tax unless they change the answer.
+
+Please explain every pension term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Where a figure is published, such as the full new State Pension, state it plainly rather than as an estimate. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make.
+
+Please flag any step that cannot be undone, such as buying an annuity.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then point me to free, impartial guidance from MoneyHelper, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Things to consider,awareness_7,Too ill to work,Can I take my pension early if my health means I have to stop working?,Too ill to work,Can I take my pension early if my health means I have to stop working?,Unchanged,What could change my plans,,,1,,,,
+Getting the most out of your pension,optimise_7,Saving more,"What do I gain by paying more into my pension, and what are the downsides?",Saving more,"What do I gain by paying more into my pension, and what are the downsides?",Unchanged,How much I need and how to get there,,,1,,,,
+Getting the most out of your pension,optimise_8,Tax on my pension,How much will I lose in tax when I take money from my pension?,Tax on my pension,How much will I lose in tax when I take money from my pension?,Unchanged,,My options for taking my pension,Paying less tax and making more of what I have,2,,,,
+Getting the most out of your pension,optimise_2,Combining pension pots,I have more than one pension. What should I think about before putting them together?,Combining pension pots,I have more than one pension. What should I think about before putting them together?,Unchanged,How much I need and how to get there,What to sort out before I retire,,2,,,,
+Getting the most out of your pension,optimise_1,Paying less tax on my income,How can I take money from my pension and savings without paying more tax than I need to?,Paying less tax on my income,How can I take money from my pension and savings without paying more tax than I need to?,Unchanged,,,Paying less tax and making more of what I have,1,,,,
+Getting the most out of your pension,optimise_4,Buying a guaranteed income,How do I decide whether to use my pension to buy an income that lasts for life?,Buying a guaranteed income,How do I decide whether to use my pension to buy an income that lasts for life?,Unchanged,,My options for taking my pension,Making my money last,2,,,,
+Getting the most out of your pension,optimise_5,Investing while taking money out,"Once I start taking an income, how should the rest of my pension be invested?",Investing while taking money out,"Once I start taking an income, how should the rest of my pension be invested?",Unchanged,,,Making my money last,1,,,,
+Anything else?,anythingElse_1,Using the value of my home,"Could my home help pay for my retirement, for example by moving somewhere smaller or borrowing against it?",,,Split into 2 (the rows below),,,,0,"Moving somewhere smaller and borrowing against the home are two routes with different rules, costs and risks. The id is kept, archived, so past counts stay readable.",,,
+Anything else?,anythingElse_6,,,Moving somewhere smaller,"How much could moving to a smaller home help pay for my retirement, and what costs should I allow for?","New: split from ""Using the value of my home""",,What to sort out before I retire,Paying less tax and making more of what I have,2,,"95 of a ceiling of 95: 100% of the best achievable, signed off","How much could moving to a smaller home help pay for my retirement, and what costs should I allow for? Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that gives the answer in a line: the rough amount of cash a typical move might free up once costs are paid. Take the figures in the summary straight from your worked example, so the summary and the working show exactly the same numbers.
+
+The main points, most important first, are these. The most important is how much cash downsizing could free up, shown with one short worked example in round numbers that takes the sale price, takes off the price of the smaller home and the total costs, and ends with the cash left over. Use this one working only, with no general formula as well, and check that every sum adds up. The next main point is the costs to allow for, each named once with a typical figure, inside that working rather than in a separate list as well: Stamp Duty Land Tax (the tax paid when buying a home in England and Northern Ireland, with different taxes in Scotland and Wales), worked out from the current rates for the price used, plus estate agent fees, solicitor fees, a survey, removals and getting the new home ready. Say accurately that Stamp Duty and agent fees go up and down with the price, while solicitor and removal costs change less. The other main point is the trade-offs, in a line or two, such as cash released against less space, moving away from family or friends, and the cost of moving again later.
+
+Anything else is optional. Only if it helps, say in one plain sentence that a large sum of cash could reduce means-tested benefits (help such as Pension Credit that you only get if your income and savings are low enough). Leave this out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as Capital Gains Tax, inheritance tax or where to invest the cash unless they change the answer.
+
+Please explain every pension, tax or benefit term in plain words, and spell out every set of initials, such as VAT (Value Added Tax), the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state your assumptions, such as the house prices and the part of the UK used in the example.
+
+Please say clearly that selling and buying a home is hard to undo, and add one short warning that people holding a large sum of cash are often targeted by scams.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then point me to free, impartial guidance from MoneyHelper, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Anything else?,anythingElse_7,,,Borrowing against my home,"How does borrowing against my home in retirement (equity release) work, and what are the risks?","New: split from ""Using the value of my home""",,,Paying less tax and making more of what I have; Planning for later life and my family,2,,"89 of a ceiling of 93: 95.7% of the best achievable, signed off","How does borrowing against my home in retirement (equity release) work, and what are the risks? Please answer in British English, using UK rules.
+
+Please open with one sentence saying this is general information and not regulated financial advice. Then start with a short summary that answers my question straight away.
+
+The main points, most important first, are these. The first is how equity release works, mainly through a lifetime mortgage (a loan secured on my home that is usually repaid when I die or move into long-term care), with key figures such as the usual minimum age, a typical share of the home's value that can be borrowed at different ages, and how interest builds up on interest when nothing is repaid. Please show that growth with one short example in round numbers, and say where any borrowing range comes from. The second is the main risks and trade-offs: the debt can grow quickly and leave much less for my family, it can affect means-tested benefits (help such as Pension Credit that depends on my income and savings), and it can cost a lot to repay early. The third, briefly, is the protections, such as the no-negative-equity guarantee (a promise that I will never owe more than the home is worth); please say accurately which protections are law, which are rules set by the Financial Conduct Authority, such as the need for regulated advice before taking out a lifetime mortgage, and which are Equity Release Council standards that its members follow, such as having my own solicitor and the no-negative-equity guarantee. A story about one or two people, or five short bullets, should be able to cover these main points on their own.
+
+Anything else is optional. Only if it helps, briefly mention home reversion (selling part or all of the home in return for a lump sum or income while living there) as the other type. Leave optional points out if the presentation note at the end asks for a short or story-led answer. Please answer only what I asked, and leave out side topics such as inheritance tax unless they change the answer.
+
+Please explain every financial term in plain words, and spell out every set of initials, the first time it is used.
+
+Please do not recommend a specific product, provider, fund or course of action. Explain the options and their trade-offs instead.
+
+Use the current UK tax year, say which tax year your figures are for, and tell me to check them on GOV.UK. Do not give any web address you are not sure is correct. Base the answer on the rules as they are now. Only mention a change that has already been announced and takes effect within the next year, saying when, if it changes the answer to this question. If you are unsure about anything, say so rather than guess, and state any assumptions you make, such as the interest rate used in an example.
+
+Please say plainly that equity release is very hard to undo, and add one short warning about scams aimed at people releasing money from their home.
+
+Keep the opening line, any warnings and the pointers to help to a sentence or two each, so that most of the answer is about my question.
+
+Near the end, before the pointers to help, tell me the one thing I should do first. Then you must point me to free, impartial guidance from MoneyHelper, and to a regulated financial adviser, who I can check on the Financial Conduct Authority (FCA) Register. Name both, using those words. Finish by suggesting one or two follow-up questions I could ask next, without answering them.
+
+The answer should be 250 to 500 words. This limit is firm: the whole answer, from the opening line to the follow-up questions, must be no more than 500 words, or less if the presentation note at the end of this prompt asks for a shorter answer.",
+Anything else?,anythingElse_2,Working in retirement,"Can I carry on working part-time once I start taking my pension, and how would it affect my tax?",Working in retirement,"Can I carry on working part-time once I start taking my pension, and how would it affect my tax?",Unchanged,,What to sort out before I retire,Paying less tax and making more of what I have,2,,,,
+Anything else?,anythingElse_3,Passing on my pension,"What happens to my pension when I die, and will my family pay tax on it?",Passing on my pension,"What happens to my pension when I die, and will my family pay tax on it?",Unchanged,,,Planning for later life and my family,1,,,,
