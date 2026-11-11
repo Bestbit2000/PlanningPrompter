@@ -14,6 +14,7 @@ paragraphs, each question's prompt, and the page code that builds the personalis
 
 | Release | Live from | What changed in the prompts | Record |
 |---|---|---|---|
+| v0.11.0 | 11 November 2026 | 3 answer-style paragraphs changed (caseStudy, factual, simple). 9 questions added (foundation_10, foundation_11, awareness_11, awareness_12, awareness_8, awareness_9, awareness_10, anythingElse_6, anythingElse_7). 4 questions removed (foundation_3, awareness_5, awareness_6, anythingElse_1). Prompt changed for 10 questions (foundation_5, awareness_1, awareness_2, awareness_4, optimise_7, optimise_2, optimise_4, optimise_5, anythingElse_2, anythingElse_3). Wording shown on the site changed for 4 questions (foundation_6, foundation_2, foundation_8, anythingElse_2). How the prompt is put together changed (several questions). | [v0.11.0.md](v0.11.0.md) |
 | v0.10.0 | 22 October 2026 | How the prompt is put together changed (prompt list, several questions). | [v0.10.0.md](v0.10.0.md) |
 | v0.9.3 | 21 October 2026 | No change to any prompt. | [v0.9.3.md](v0.9.3.md) |
 | v0.9.2 | 21 October 2026 | No change to any prompt. | [v0.9.2.md](v0.9.2.md) |
