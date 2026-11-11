@@ -1277,7 +1277,10 @@ class Component extends DCLogic {
     p += 'Do not infer anything I have not told you. In particular, do not assume whether I or my partner have triggered the Money Purchase Annual Allowance (MPAA), which tax band we are in, or what State Pension we are entitled to. Use only what I have stated; whether a pension pot is crystallised or uncrystallised does not tell you whether the MPAA applies. If a missing detail would change your answer, ask me rather than guessing.\n';
     p += 'Whenever you quote an income or spending figure, give it both after tax and before tax and label which is which. The first time you do this, explain the difference in one plain sentence.\n';
     p += '\nPlease structure your response with: (1) an honest assessment of my current position, (2) the key gaps or risks I should address, (3) practical options or strategies to consider, and (4) questions I should be asking a qualified financial adviser.\n\nNote: I understand this is educational guidance only, not regulated financial advice.';
-    this.setState({ outputText: this.withStyle(p) });
+    // With an answer style, the numbered sections and lists asked for above give way to it,
+    // while their points and the assumptions list stay (PO-184, as PO-183 does for the list).
+    const styled = this.withStyle(p);
+    this.setState({ outputText: styled === p ? p : styled + '\n' + 'Present my answer this way even where I asked above for a numbered structure or a list: cover the same points within it, and still list your assumptions first.' });
   };
 
   copyFinal = () => { this.track('prompt_copied', 'personalised'); this.copyText(this.state.outputText, 'Prompt copied'); };
