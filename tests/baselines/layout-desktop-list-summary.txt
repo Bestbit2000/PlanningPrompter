@@ -39,7 +39,7 @@ body 0,0,1280,1502.5 s0
 #dc-root>div1>div1>main2>div4>div3>div1>h31 137,579.5,1006,25 s33
 #dc-root>div1>div1>main2>div4>div3>div2 113,621.5,1054,451 s34
 #dc-root>div1>div1>main2>div4>div3>div2>pre1 137,648.5,1006,400 s35
-#dc-root>div1>div1>main2>div4>div3>div2>pre1>span1 137,651.5,1008,2367 s36
+#dc-root>div1>div1>main2>div4>div3>div2>pre1>span1 137,651.5,1008,2344.5 s36
 #dc-root>div1>div1>main2>div4>div3>div3 113,1072.5,1054,80 s37
 #dc-root>div1>div1>main2>div4>div3>div3>button1 783,1089.5,134.5,47 s38
 #dc-root>div1>div1>main2>div4>div3>div3>button2 929.5,1089.5,213.5,47 s39
