@@ -149,16 +149,17 @@ test.describe('Prompt list', () => {
   });
 
   // One question keeps the chosen style even where its own prompt asks for a summary or a
-  // list: the style paragraph, then one line that says so (PO-183).
+  // list: the style paragraph, then one line that says so (PO-183), and that any length the
+  // style gives replaces the question's word limit (PO-189).
   for (const style of STYLES) {
-    test(`one question in answer style "${style.label}" ends with the line that keeps the style (PO-183)`, async ({ tool, page }) => {
+    test(`one question in answer style "${style.label}" ends with the line that keeps the style and its length (PO-183, PO-189)`, async ({ tool, page }) => {
       await tool.answerQuiz(STAGES[1].label, STAGES[1].topics[1].label, style.label);
       await rows(tool).nth(0).click();
       await tool.button('Create my prompt →').click();
       const prompt = (await page.getByRole('region', { name: 'Your prompt' }).textContent())!;
       expect(prompt).not.toContain('How to answer these together');
       expect(prompt).not.toContain("Present every question's answer");
-      expect(prompt.trim().endsWith('still applies.\nPresent my answer this way even where my question asks for a summary or a list.')).toBe(true);
+      expect(prompt.trim().endsWith('still applies.\nPresent my answer this way even where my question asks for a summary or a list. Where this presentation note gives a length, keep to it: it replaces the word limit in my question.')).toBe(true);
       expect(prompt).toMatchSnapshot(`list-prompt-one-${style.id}.txt`);
     });
   }

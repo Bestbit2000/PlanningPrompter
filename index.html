@@ -1166,11 +1166,12 @@ class Component extends DCLogic {
   // said once (PO-127), added last so it overrides each question's own length and closing.
   // With an answer style, every part keeps it, rather than falling back to the summary and
   // list some question prompts ask for (PO-155). One question with an answer style gets the
-  // same instruction in one line, as its prompt asks for a summary and a list too (PO-183).
+  // same instruction in one line, as its prompt asks for a summary and a list too (PO-183),
+  // and any length the style gives replaces the question's 250 to 500 words (PO-189).
   withBudget = (text, count) => {
     const style = this.state.browseAnswers.style;
     const hasStyle = !!((PROMPTS_DATA.styleBlocks || {})[style] || {}).text;
-    if (count < 2) return hasStyle ? text + '\n' + 'Present my answer this way even where my question asks for a summary or a list.' : text;
+    if (count < 2) return hasStyle ? text + '\n' + 'Present my answer this way even where my question asks for a summary or a list. Where this presentation note gives a length, keep to it: it replaces the word limit in my question.' : text;
     const b = COMBINED_BUDGET[style] || COMBINED_BUDGET;
     return text + '\n\n' + 'How to answer these together:\n'
       + `I have asked ${count} questions. Answer each in turn under its own short heading, in the order I asked them. `
