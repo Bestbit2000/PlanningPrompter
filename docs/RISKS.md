@@ -66,6 +66,11 @@ Out-of-date allowances, wrong tax treatment, invented rules.
   The AI must use the current UK tax year, say which year its figures are for,
   tell the user to check GOV.UK, and say when it is unsure. The judge's safety
   score penalises a missing tax year.
+- **Tax year line:** for the "Short and simple descriptions" style the site
+  adds a line that states the current UK tax year, worked out from the date in
+  UK time, so it changes on 6 April without anyone updating it (PO-206). No
+  figure is written into a prompt. In testing, no answer given that line used
+  an earlier year's figures.
 - **On the site:** the launch dialog now carries a "Before you use the answer"
   box whose first line is "Check the figures. AI chatbots can get facts and tax
   rules wrong."

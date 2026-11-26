@@ -214,6 +214,18 @@ test.describe('Personalised wizard', () => {
     expect(tool.countsOf('field_used')).toEqual([]);
   });
 
+  // Short and simple's "Free help:" line points to the guidance "my question names". This
+  // prompt names none, so the site names it, in that style only (PO-206).
+  test('in short and simple the prompt states the tax year and names the free help (PO-206)', async ({ tool }) => {
+    await startWizard(tool, [0], STYLES[2].label);
+    for (let n = 2; n <= 6; n++) await next(tool);
+    await tool.button('Create prompt →').click();
+    const prompt = await promptText(tool);
+    expect(prompt).toContain('\n\nThe current UK tax year is 2026/27 (6 April 2026 to 5 April 2027). Use the figures and rules for that year, and tell me to check them on GOV.UK.\n\nHow to present your answer:\n');
+    expect(prompt.trim().endsWith('still list your assumptions first. For "Free help:", point me to MoneyHelper and to a regulated financial adviser I can check on the FCA Register.')).toBe(true);
+    expect(prompt).toMatchSnapshot('wizard-prompt-simple.txt');
+  });
+
   for (const level of ['Minimum', 'Comfortable', 'Other']) {
     test(`lifestyle "${level}" and the boxes that only count in context`, async ({ tool, page }) => {
       await startWizard(tool, [1], STYLES[2].label);

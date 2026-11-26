@@ -98,6 +98,10 @@ export const test = base.extend<{ tool: Tool }>({
       });
     });
 
+    // A short and simple prompt states the current UK tax year, worked out from today's date
+    // (PO-206). The date is fixed so the baselines do not change each 6 April; timers still run.
+    await page.clock.setFixedTime(new Date('2026-11-18T12:00:00Z'));
+
     page.on('pageerror', (err) => tool.errors.push(String(err)));
     page.on('console', (msg) => { if (msg.type() === 'error') tool.errors.push(msg.text()); });
 

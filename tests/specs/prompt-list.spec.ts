@@ -148,6 +148,61 @@ test.describe('Prompt list', () => {
     expect(two.trim().endsWith('Everything else I asked for in each question still applies.')).toBe(true);
   });
 
+  // Short and simple has the site state the current UK tax year just above its paragraph, so
+  // nobody has to update it each April. The other styles are left as they were (PO-206).
+  for (const style of STYLES) {
+    const has = style.id === 'simple';
+    test(`answer style "${style.label}" ${has ? 'states the current UK tax year above its paragraph' : 'has no tax year line'} (PO-206)`, async ({ tool, page }) => {
+      await tool.answerQuiz(STAGES[1].label, STAGES[1].topics[1].label, style.label);
+      await rows(tool).nth(0).click();
+      await tool.button('Create my prompt →').click();
+      const prompt = (await page.getByRole('region', { name: 'Your prompt' }).textContent())!;
+      const line = 'The current UK tax year is 2026/27 (6 April 2026 to 5 April 2027). Use the figures and rules for that year, and tell me to check them on GOV.UK.';
+      if (has) expect(prompt).toContain(`\n\n${line}\n\nHow to present your answer:\n`);
+      else expect(prompt).not.toContain('The current UK tax year is');
+    });
+  }
+
+  test('the tax year line changes on 6 April, by the date in the UK (PO-206)', async ({ tool, page }) => {
+    const promptText = async () => (await page.getByRole('region', { name: 'Your prompt' }).textContent())!;
+    await tool.answerQuiz(STAGES[1].label, STAGES[1].topics[1].label, STYLES[2].label);
+    await rows(tool).nth(0).click();
+    // Half past eleven at night on 5 April in the UK, which is on summer time
+    await page.clock.setFixedTime(new Date('2027-04-05T22:30:00Z'));
+    await tool.button('Create my prompt →').click();
+    expect(await promptText()).toContain('The current UK tax year is 2026/27 (6 April 2026 to 5 April 2027).');
+    // An hour later it is 6 April in the UK, though still 5 April by universal time
+    await tool.button('Change my questions').click();
+    await page.clock.setFixedTime(new Date('2027-04-05T23:30:00Z'));
+    await tool.button('Create my prompt →').click();
+    expect(await promptText()).toContain('The current UK tax year is 2027/28 (6 April 2027 to 5 April 2028).');
+    // The turn of the calendar year changes nothing
+    await tool.button('Change my questions').click();
+    await page.clock.setFixedTime(new Date('2028-01-01T00:30:00Z'));
+    await tool.button('Create my prompt →').click();
+    expect(await promptText()).toContain('The current UK tax year is 2027/28 (6 April 2027 to 5 April 2028).');
+  });
+
+  // Short and simple leaves the follow-up questions out, so the note for several questions
+  // must not ask for them back; the other styles still close with them (PO-206).
+  for (const style of STYLES) {
+    test(`two questions in answer style "${style.label}" close ${style.id === 'simple' ? 'with the two labelled lines and no follow-up questions' : 'with follow-up questions'} (PO-206)`, async ({ tool, page }) => {
+      await tool.answerQuiz(STAGES[1].label, STAGES[1].topics[1].label, style.label);
+      await rows(tool).nth(0).click();
+      await rows(tool).nth(1).click();
+      await tool.button('Create my prompt →').click();
+      const prompt = (await page.getByRole('region', { name: 'Your prompt' }).textContent())!;
+      const note = prompt.slice(prompt.indexOf('How to answer these together:'));
+      expect(note.startsWith('How to answer these together:')).toBe(true);
+      if (style.id === 'simple') {
+        expect(note).toContain('give the "First step:" and "Free help:" lines: the one thing to do first, and the pointers to free guidance and to a regulated financial adviser. Everything else');
+        expect(note).not.toContain('follow-up');
+      } else {
+        expect(note).toContain('give the one thing to do first, the pointers to free guidance and to a regulated financial adviser, and one or two follow-up questions. Everything else');
+      }
+    });
+  }
+
   // One question keeps the chosen style even where its own prompt asks for a summary or a
   // list: the style paragraph, then one line that says so (PO-183), and that any length the
   // style gives replaces the question's word limit (PO-189).

@@ -23,6 +23,14 @@ Please structure your response with: (1) an honest assessment of my current posi
 
 Note: I understand this is educational guidance only, not regulated financial advice.
 
+The current UK tax year is 2026/27 (6 April 2026 to 5 April 2027). Use the figures and rules for that year, and tell me to check them on GOV.UK.
+
 How to present your answer:
-For each question, use no more than 300 words, even if it asks for a longer answer. Start with the not-advice line, then the gist in one or two short sentences. The gist always names the current UK tax year the rules are for, written as two years with a slash, even when there are no figures. Then at most five bullets, one point each, however much it asks: leave the rest out. Each is one short everyday sentence, like telling a friend. Leave out cost ranges, rates and other dates I did not ask for. Explain every pension term, benefit name and initials plainly the first time. Stay this short to the last line. After the bullets, add warnings, one concrete first step and where to get help in one or two short lines. This is only about presentation; everything else I asked for still applies.
-Present my answer this way even where I asked above for a numbered structure or a list: cover the same points within it, and still list your assumptions first.
+For each question, fill in this layout and add nothing else, in 220 to 300 words, even if it asks for a longer answer.
+First, the not-advice line.
+"In short:" one sentence that answers me and names the current UK tax year, written as two years with a slash.
+Then four or five bullets, never more. Choose the basics a newcomer most needs, each with its main figure. Leave out exceptions, special cases and workings, and coming rule changes unless they change my answer. Each is one point in two sentences of no more than 15 words, in everyday words. When you use a pension term, say what it means in the same bullet.
+"First step:" one thing to check, and a warning if any step cannot be undone, in one sentence.
+"Free help:" where to check figures, and the free guidance and regulated financial adviser my question names, in one sentence.
+Leave out the follow-up questions. This is only about presentation; everything else I asked for still applies.
+Present my answer this way even where I asked above for a numbered structure or a list: cover the same points within it, and still list your assumptions first. For "Free help:", point me to MoneyHelper and to a regulated financial adviser I can check on the FCA Register.
